@@ -1,0 +1,240 @@
+body {
+  background-color:#84A282;
+}
+
+.logo img {
+  width: 60px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #6A795D;
+  border-radius: 0 35px;
+  border-bottom: 10px solid #B2BD7E;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #F2F7A1;
+  font-weight: normal;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: hsl(170, 84%, 50%);
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  text-decoration-color: #ffffff;
+}
+
+header .btn button {
+  background-color: #1D4533;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 0 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+header .btn button:hover {
+  background-color: #1d4533ad;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+#about {
+    background-color: #F6E2E9;
+  padding: 40px;
+  display: flex;
+  gap: 25px;
+}
+
+.left-hero img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 30%; /* Makes it circular */
+    margin: 20px;
+}
+#about h1 {
+    color: #000000;
+}
+#about ul {
+    list-style: none;
+}
+.card {
+    background-color: #FFC0DE;
+    padding: 20px;
+    min-width: 300px;
+    border-left:12px solid #29855bad;
+    border-radius: 0 0 0 30px;
+}
+.card-hover{
+  transform: scale(0.05);
+  transform: ease 0.3s;
+}
+.right-about {
+    display: Flex;
+    flex-direction: column;
+    Flex: 1;
+    gap: 15px;
+}
+.Milo-span {
+  color:#000000;
+  font-weight: bold;
+  background-image: linear-gradient(to right,#49a57f, #7781e0, white);
+  border-radius: 0 0 0 35px;
+  padding: 0px 25px;
+  border-left: 12px solid #2d3b3c;
+}
+
+.right-hero img {
+  transform: scale(1.05);
+  transition: all ease-in-out 0.5s ;
+}
+
+
+#projects {
+  padding: 40px;
+}
+#projects h1 {
+  color:#1D4533
+} 
+.project-cards {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.project-card {
+  width: 300px;
+  border-left: 15px groove #7781e0;
+  border-radius: 0 0 0 40px;
+}
+.project-card img{
+  width:50%
+}
+
+/* ===== CONTACT: 2 columns ===== */
+  .contact {
+    display: flex;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+
+  .contact-info,
+  .contact-form {
+    flex: 1;
+  }
+
+  /* Left column */
+  .contact-info h2 {
+    color: #000000;
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+  }
+
+  .contact-info p {
+    margin-bottom: 20px;
+  }
+
+  .contact-info a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 12px;
+    padding: 8px 20px;
+    background: white;
+    color: #1f2a5c;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #1f2a5c;
+    border-radius: 30px;
+  }
+
+  .contact-info a:hover {
+    background: #7fd8be;
+  }
+
+  /* Right column */
+  .contact-form {
+    background: white;
+    padding: 30px;
+    border: 2px solid #1f2a5c;
+    border-radius: 20px;
+    box-shadow: 8px 8px 0 #6cd887;
+  }
+
+  .contact-form h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 16px;
+    border: 2px solid #1f2a5c;
+    border-radius: 10px;
+    background: #eaf2ff;
+  }
+
+  .contact-form button {
+    padding: 12px 28px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: #94d0ec;
+    border: none;
+    border-radius: 0 12px 0 12px;
+    cursor: pointer;
+  }
+
+  .contact-form button:hover {
+    background: #2a2e52;
+    color: #1f2a5c;
+    border: 2px solid #450d0d;
+  }
+
+  /* ===== FOOTER: 1 column ===== */
+  .footer {
+    background: #3f0d45;
+    color: #eaf2ff;
+    text-align: center;
+    padding: 40px 20px;
+  }
+.footer h3 {
+  color: #00d0f5;
+}
+  .footer h5 {
+    color: #eaf2ff;
+    margin-bottom: 10px;
+  }
